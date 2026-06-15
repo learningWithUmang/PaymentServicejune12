@@ -6,7 +6,7 @@ import org.springframework.stereotype.Component;
 @Component
 public class PaymentGatewayChooser {
     @Autowired
-    private Stripe stripe;
+    private StripeGateway stripe;
 
     @Autowired
     private Razorpay razorpay;

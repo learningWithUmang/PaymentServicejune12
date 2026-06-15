@@ -19,7 +19,7 @@ public class PaymentService implements IPaymentService{
                                  String name,
                                  String email) throws RazorpayException {
         PaymentGateway paymentGateway = paymentGatewayChooser.choosePaymentGateway
-                ("razorpay"); //business logic to choose the gateway
+                ("stripe"); //business logic to choose the gateway
 
 
         return paymentGateway.createPaymentLink(
